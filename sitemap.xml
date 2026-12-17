@@ -1,17 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dennangluong.thanhdatled.com/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/san-pham/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/den-nang-luong-mat-troi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/den-pha-nang-luong-mat-troi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/den-duong-nang-luong-mat-troi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/den-san-vuon-nang-luong-mat-troi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/pin-luu-tru-lifepo4/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/bo-dieu-khien-sac-nang-luong-mat-troi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/san-pham/bo-den-duong-nang-luong-mat-troi-roi-the-120w-tdl-cv203/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/san-pham/den-duong-nang-luong-mat-troi-lien-the-50w-tdl-cv202/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/bai-viet/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/gioi-thieu/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dennangluong.thanhdatled.com/lien-he/</loc><lastmod>2026-12-17</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://dennangluong.thanhdatled.com/</loc></url>
+  <url><loc>https://dennangluong.thanhdatled.com/gioi-thieu/</loc></url>
+  <url><loc>https://dennangluong.thanhdatled.com/bai-viet/</loc></url>
+  <url><loc>https://dennangluong.thanhdatled.com/den-nang-luong-mat-troi/</loc></url>
+  <url><loc>https://dennangluong.thanhdatled.com/san-pham/bo-den-duong-nang-luong-mat-troi-roi-the-120w-tdl-cv203/</loc><image:image><image:loc>https://bizweb.dktcdn.net/thumb/medium/100/510/268/products/bo-den-duong-nang-luong-mat-troi-roi-the-120w-sl-cv203-tron-bo-dau-den-tam.webp?v=1794477020183</image:loc><image:title>Bộ đèn đường năng lượng mặt trời rời thể 120W TDL-CV203</image:title></image:image></url>
+  <url><loc>https://dennangluong.thanhdatled.com/san-pham/den-duong-nang-luong-mat-troi-lien-the-50w-tdl-cv202/</loc><image:image><image:loc>https://bizweb.dktcdn.net/thumb/medium/100/510/268/products/den-duong-nang-luong-mat-troi-lien-the-50w-sl-cv202-tam-pin-tren-mat-den.webp?v=1794477008163</image:loc><image:title>Đèn đường năng lượng mặt trời liền thể 50W TDL-CV202</image:title></image:image></url>
+  <url><loc>https://dennangluong.thanhdatled.com/bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/</loc><image:image><image:loc>https://lotuslighting.vn/wp-content/uploads/2024/12/IMG_3671.jpg</image:loc><image:title>Đèn pha năng lượng mặt trời là gì? Cấu tạo và ứng dụng thực tế</image:title></image:image></url>
+  <url><loc>https://dennangluong.thanhdatled.com/bai-viet/cach-chon-den-duong-nang-luong-mat-troi-cho-duong-lang-khu-dan-cu/</loc><image:image><image:loc>https://lotuslighting.vn/wp-content/uploads/2024/12/IMG_3671.jpg</image:loc><image:title>Cách chọn đèn đường năng lượng mặt trời cho đường làng, khu dân cư</image:title></image:image></url>
 </urlset>
