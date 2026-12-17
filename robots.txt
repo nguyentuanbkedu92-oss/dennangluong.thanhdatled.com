@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://dennangluong.thanhdatled.com/sitemap.xml
