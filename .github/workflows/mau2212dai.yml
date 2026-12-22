@@ -1,0 +1,32 @@
+name: mau2212dai
+on:
+  push:
+    paths:
+      - '.github/workflows/mau2212dai.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tai file mau tu Drive
+        run: |
+          dl(){ curl -L --fail -o "$2" "https://drive.google.com/uc?export=download&confirm=t&id=$1"; }
+          mkdir -p san-pham/bo-den-duong-nang-luong-mat-troi-roi-the-120w-tdl-cv203 bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te den-nang-luong-mat-troi bai-viet gioi-thieu
+          dl 1xl3Tp5qml8CGz-_uRvwLovXg7oRMlZAR san-pham/bo-den-duong-nang-luong-mat-troi-roi-the-120w-tdl-cv203/index.html
+          dl 1x2V0cbKQ1jBiHH3cwMpkz0tmQP_IiBcu bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/index.html
+          dl 13Y3b6RVw-1Hn6wbWAdPC8h7cLbEDewJK index.html
+          dl 1fVuLEoELdAYHvrDvvP00ZfzTFWfQRJT6 den-nang-luong-mat-troi/index.html
+          dl 1QOm3AJPa4Xh0_w1AV3PNiKcnjy3oG9af bai-viet/index.html
+          dl 1aaE455VPPfjX0ipHz0RGr3Z2KnZ7szGK gioi-thieu/index.html
+          dl 12-wNXC2oXBPzgNRI1F0KDcebjog0YXfK robots.txt
+          grep -q 'data-tdl-v3' bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/index.html
+          grep -q 'Checklist hỏi người bán' bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/index.html
+      - name: Commit
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'actions@github.com'
+          git add -A
+          git diff --cached --quiet || git commit -m 'Bai mau DenNangLuong ban dai 2381 tu 22/12/2026'
+          git push
