@@ -1,0 +1,46 @@
+name: aptoanbo2212
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Drive folder and write files
+        run: |
+          pip install -q gdown
+          mkdir -p /tmp/ll
+          gdown --folder "https://drive.google.com/drive/folders/1Qnd_WSn1ENo9ylf0WK7rrhdQ9sv7FTbj" -O /tmp/ll
+          python3 - <<'PY'
+          import pathlib, re
+          root=pathlib.Path('/tmp/ll')
+          files=[p for p in root.rglob('*') if p.is_file()]
+          print('downloaded',len(files))
+          assert len(files)==30,[str(p) for p in files]
+          for p in files:
+              rel=p.name.replace('__','/')
+              dest=pathlib.Path(rel); dest.parent.mkdir(parents=True,exist_ok=True)
+              data=p.read_bytes(); text=data.decode('utf-8')
+              assert '[object Object]' not in text,rel
+              assert 'chính hãng' not in text and '24/7' not in text,rel
+              if rel.endswith('.html'):
+                  assert text.count('<h1')==1,(rel,text.count('<h1'))
+                  assert '0986474671' in text,rel
+              dest.write_bytes(data); print(rel,len(data))
+          sm=pathlib.Path('sitemap.xml').read_text(encoding='utf-8')
+          print('sitemap loc',sm.count('<loc>'))
+          assert sm.count('<loc>')==22
+          for p in pathlib.Path('bai-viet').glob('*/index.html'):
+              t=re.sub(r'<script.*?</script>|<style.*?</style>',' ',p.read_text(encoding='utf-8'),flags=re.S)
+              t=re.sub(r'<[^>]+>',' ',t); print('words',p.parent.name,len(t.split()))
+          PY
+      - name: Commit and remove workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -f .github/workflows/aptoanbo2212.yml
+          git add -A
+          git commit -m "DenNangLuong: ap toan bo giao dien lam lai 22/12/2026" || echo "no changes"
+          git push
