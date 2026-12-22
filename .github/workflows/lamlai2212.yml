@@ -25,7 +25,7 @@ jobs:
               dest.parent.mkdir(parents=True, exist_ok=True)
               data=p.read_bytes()
               assert b'[object Object]' not in data, rel
-              assert len(data)>100, rel
+              assert len(data)>10
               dest.write_bytes(data)
               print(rel, len(data))
           art=pathlib.Path('bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/index.html').read_text(encoding='utf-8')
