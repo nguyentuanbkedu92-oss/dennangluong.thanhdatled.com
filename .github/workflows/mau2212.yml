@@ -10,7 +10,7 @@ jobs:
       - name: Publish sample
         run: |
           set -e
-          dl() { curl -fL "https://drive.google.com/uc?export=download&id=$1" -o "$2"; }
+          dl() { curl -fL "https://drive.google.com/uc?export=download&confirm=t&id=$1" -o "$2"; }
           dl 1Q_l4yPTb9Sh3Dxp-TD8QH9ajX2-8qdbd san-pham/bo-den-duong-nang-luong-mat-troi-roi-the-120w-tdl-cv203/index.html
           dl 1A3tLs4ad1gN-5xKGZGTKFBrD5pMMELp_ bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/index.html
           dl 1goHnpeIhpamFjzTyqA7nmcZFpJv3D__t index.html
@@ -20,9 +20,10 @@ jobs:
           dl 1Qh60Kch68bjxtIuOIr6GDzWFZHttgxzd sitemap.xml
           dl 1sLLh7C-JWbMD3rJr-rYNURYMxUSDCIUf robots.txt
           grep -q 'data-tdl-v3' san-pham/bo-den-duong-nang-luong-mat-troi-roi-the-120w-tdl-cv203/index.html
-          grep -q 'data-tdl-v3' bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/index.html
+          grep -q '<urlset' sitemap.xml
+          grep -q 'Sitemap:' robots.txt
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add san-pham/bo-den-duong-nang-luong-mat-troi-roi-the-120w-tdl-cv203/index.html bai-viet/den-pha-nang-luong-mat-troi-la-gi-cau-tao-va-ung-dung-thuc-te/index.html index.html den-nang-luong-mat-troi/index.html bai-viet/index.html gioi-thieu/index.html sitemap.xml robots.txt
-          git commit -m 'Mau chuan hoa DenNangLuong 22/12/2026: TDL-CV203 + bai den pha + core'
+          git diff --cached --quiet || git commit -m 'Sua sitemap robots mau DenNangLuong 22/12/2026'
           git push
